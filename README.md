@@ -1,11 +1,9 @@
-# Animal Shelter Project: Predicting Cat Adoption
+# From Stray to Stay: Predicting Adoption for Shelter Cats
+
+### Project Overview
+=> Approximately 3.4 million cats enter animal shelters in the US each year and only around one third are fortunate to find new homes through adoption. This project is to conduct EDA  and create a binary classification model to predict adoption so that we can provide optimal care for cats. The project uses 'intake' and 'outcome' datasets collected by Austin Animal Shelter in Texas, and extract information of cats from 2020 to 2023. A final model, voting classifier, achieved an 77% accuracy and f1 score for adoption prediction.
 
 
-•	Project Title
-o	Including a descriptive title that states the type of analysis and project draws in your prospective employer. Do not title your project “Portfolio Project”; instead try adding the modeling algorithm and data used to your title. For example: “Natural Language Processing of Election Day Tweets.”
-•	Project Overview
-o	A project overview should be a few sentences long stating the problem you solved, what data was used in the project, and your modeling results. 
-=> 
 •	Business Understanding 
 o	You should have a section that showcases the stakeholder(s) and the business problem you tried to solve. Feel free to add citations of research you did on your business problem here as well. 
 •	Data Understanding 
