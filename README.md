@@ -1,7 +1,7 @@
 # From Stray to Stay: Predicting Adoption for Shelter Cats
 
-### Project Overview
-Approximately 3.4 million cats enter animal shelters in the US each year, and only around one third are fortunate to find new homes through adoption. This project aims to conduct Exploratory Data Analysis (EDA) on data from an animal shelter and create a binary classification model predicting cat adoption. The goal is to identify factors influencing adoption, thereby improving care and support for these animals. A final model, a voting classifier, achieved a 77% accuracy and 81% of F1 score for adoption prediction.
+### Overview
+Approximately 3.4 million cats enter animal shelters in the US each year, and only around one third are fortunate to find new homes through adoption. This project aims to conduct Exploratory Data Analysis (EDA) on data from an animal shelter and create a binary classification model predicting cat adoption. The goal is to identify factors influencing adoption and predict cat's adoption, thereby improving care and support for the animal. A final model, a voting classifier, achieved a 77% accuracy and 81% of F1 score for adoption prediction.
 
 ### Data Understanding 
 The project utilizes shelter animals' [intake](https://data.austintexas.gov/Health-and-Community-Services/Austin-Animal-Center-Intakes/wter-evkm) and [outcome](https://data.austintexas.gov/Health-and-Community-Services/Austin-Animal-Center-Outcomes/9t4d-g238) datasets collected by the Austin Animal Shelter in Texas, focusing exclusively on data for cats from 2020 to 2023. Combining these two datasets requires extensive data cleaning and feature engineering due to multiple intake and outcome records for some cats, as well as discrepancies in values such as 'intake condition' and 'intake age'. For example, a cat listed as being in 'Aged' condition is recorded as being '2 days' old.
