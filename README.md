@@ -1,4 +1,4 @@
-# From Stray to Stay: Predicting Adoption for Shelter Cats
+# Predictive Analytics for Animal Care: Factors Influencing Shelter Cat Adoption
 
 ### Overview
 Approximately 3.4 million cats enter animal shelters in the US each year, and only around one third are fortunate to find new homes through adoption. This project aims to conduct Exploratory Data Analysis (EDA) on data from an animal shelter and create a binary classification model predicting cat adoption. The goal is to identify factors influencing adoption and predict cat's adoption, thereby improving care and support for the animal. A final model, a voting classifier, achieved a 77% accuracy and 81% of F1 score for adoption prediction.
